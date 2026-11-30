@@ -4,3 +4,4 @@ coverage/
 reports/
 dsh-test-kit-result.json
 .DS_Store
+.tmp/
