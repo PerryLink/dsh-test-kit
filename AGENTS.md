@@ -6,7 +6,7 @@ Stable rules only — do not add drifting counts or dated measurements here.
 ## Layout
 
 Top-level directories: docs/, lib/, scripts/, src/, tests/
-Key files: package.json, tsconfig.json, README.md
+Key files: package.json, tsconfig.json, AGENTS.md, README.md
 
 Source lives under src/ (or the entry declared in package.json exports); tests live under test/ or tests/.
 
