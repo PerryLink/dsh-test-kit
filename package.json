@@ -47,7 +47,7 @@
     "node": "^22.19.0 || >=24.9.0"
   },
   "scripts": {
-    "check": "pnpm run typecheck && pnpm test",
+    "check": "pnpm run typecheck && pnpm test && npm run build && node lib/cli.js --version",
     "build": "tsdown && node scripts/verify-build.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
