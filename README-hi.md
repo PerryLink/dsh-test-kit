@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-test-kit-hero-en-light.webp" width="100%" alt="dsh-test-kit: npm:dsh-example@1.0.0 का एक दर्ज किया गया टेस्ट ड्राइव — install, patchEffective true वाला config, smoke, uninstall और cleanup सभी पास; दाईं ओर फ़्रोज़न dsh-test-drive/v1 रिकॉर्ड और pass वर्डिक्ट">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-en-light.webp" width="100%" alt="dsh-test-kit: npm:dsh-example@1.0.0 का एक दर्ज किया गया टेस्ट ड्राइव — install, patchEffective true वाला config, smoke, uninstall और cleanup सभी पास; दाईं ओर फ़्रोज़न dsh-test-drive/v1 रिकॉर्ड और pass वर्डिक्ट">
 </picture>
 
 # dsh-test-kit
@@ -45,8 +45,8 @@
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="dsh-test-kit संरचना: एक प्लगइन लक्ष्य थ्रोअवे DSH_HOME में इंस्टॉल होता है, dump-config की पैच लेयर जाँची जाती है, बिना क्रेडेंशियल वाला headless स्मोक उसे बूट करता है, फिर पैकेज हटाया जाता है और अपनी टेम्प रूट को क्वारंटीन किया जाता है; फ़्रोज़न dsh-test-drive/v1 रिकॉर्ड Markdown/JUnit रिपोर्ट और pass/fail/partial/unknown वर्डिक्ट को चलाता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="dsh-test-kit संरचना: एक प्लगइन लक्ष्य थ्रोअवे DSH_HOME में इंस्टॉल होता है, dump-config की पैच लेयर जाँची जाती है, बिना क्रेडेंशियल वाला headless स्मोक उसे बूट करता है, फिर पैकेज हटाया जाता है और अपनी टेम्प रूट को क्वारंटीन किया जाता है; फ़्रोज़न dsh-test-drive/v1 रिकॉर्ड Markdown/JUnit रिपोर्ट और pass/fail/partial/unknown वर्डिक्ट को चलाता है">
 </picture>
 
 *संरचना: इंस्टॉल → प्रमाण → रिकॉर्ड; `verdict` और एग्ज़िट कोड `stages[]` से निकलते हैं, `render` रिकॉर्ड के अपने दावे पर भरोसा करने के बजाय वर्डिक्ट फिर से मोड़ता है, और डायग्राम के अंदर के लेबल असली स्टेज, फ़्लैग और फ़ाइल नाम हैं, इसलिए एक ही चित्र पाँचों भाषाओं के लिए काम आता है।*
@@ -288,7 +288,7 @@ tests/                     CLI + subprocess specs and the scripted fake dsh
 
 ## विकास
 
-![dsh-test-kit: रिपॉज़िटरी में शामिल स्क्रिप्टेड dsh फ़िक्स्चर के साथ एक असली टेस्ट ड्राइव — install, config, smoke, uninstall और cleanup सभी पास, फ़्रोज़न रिकॉर्ड लिखा गया, और render ने Markdown + JUnit की जोड़ी बनाई](docs/assets/dsh-test-kit-demo.gif)
+![dsh-test-kit: रिपॉज़िटरी में शामिल स्क्रिप्टेड dsh फ़िक्स्चर के साथ एक असली टेस्ट ड्राइव — install, config, smoke, uninstall और cleanup सभी पास, फ़्रोज़न रिकॉर्ड लिखा गया, और render ने Markdown + JUnit की जोड़ी बनाई](https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-demo.gif)
 
 *एनिमेटेड: CLI का असली आउटपुट — पहले `node lib/cli.js run npm:dsh-example@1.0.0 --dsh tests/fixtures/fake-dsh.mjs`, फिर `render` (2026-11-21 को दोबारा चलाया गया)। यहाँ `dsh` रिपॉज़िटरी में शामिल स्क्रिप्टेड फ़िक्स्चर है, इसलिए पूरा run → रिकॉर्ड → रिपोर्ट चक्र बिना नेटवर्क इंस्टॉल और बिना DSH होस्ट के भी असली है; असली लक्ष्य के लिए वही कमांड `--dsh /path/to/dsh` के साथ चलती है।*
 

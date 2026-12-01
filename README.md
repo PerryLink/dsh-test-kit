@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-test-kit-hero-en-light.webp" width="100%" alt="dsh-test-kit: one recorded test drive of npm:dsh-example@1.0.0 — install, config with patchEffective true, smoke, uninstall and cleanup all pass; the frozen dsh-test-drive/v1 record and the pass verdict are on the right">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-en-light.webp" width="100%" alt="dsh-test-kit: one recorded test drive of npm:dsh-example@1.0.0 — install, config with patchEffective true, smoke, uninstall and cleanup all pass; the frozen dsh-test-drive/v1 record and the pass verdict are on the right">
 </picture>
 
 # dsh-test-kit
@@ -45,8 +45,8 @@ throwaway profile's install.
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="dsh-test-kit structure: a plugin target is installed into a throwaway DSH_HOME, the dump-config patch layer is checked, a keyless headless smoke boots it, then the package is removed and the owned temp root quarantined; the frozen dsh-test-drive/v1 record drives the Markdown/JUnit reports and the pass/fail/partial/unknown verdict">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="dsh-test-kit structure: a plugin target is installed into a throwaway DSH_HOME, the dump-config patch layer is checked, a keyless headless smoke boots it, then the package is removed and the owned temp root quarantined; the frozen dsh-test-drive/v1 record drives the Markdown/JUnit reports and the pass/fail/partial/unknown verdict">
 </picture>
 
 *Structure: install → prove → record; `verdict` and the exit code are derived from `stages[]`, `render` re-folds the verdict instead of trusting the record's own claim, and the token labels inside the diagram are the real stage, flag and file names, so the same picture serves all five languages.*
@@ -292,7 +292,7 @@ with plain Node.
 
 ## Development
 
-![dsh-test-kit: a real test-drive run against the committed scripted dsh fixture — install, config, smoke, uninstall and cleanup all pass, the frozen record is written, and render emits the Markdown + JUnit pair](docs/assets/dsh-test-kit-demo.gif)
+![dsh-test-kit: a real test-drive run against the committed scripted dsh fixture — install, config, smoke, uninstall and cleanup all pass, the frozen record is written, and render emits the Markdown + JUnit pair](https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-demo.gif)
 
 *Animated: the CLI's own output for `node lib/cli.js run npm:dsh-example@1.0.0 --dsh tests/fixtures/fake-dsh.mjs` followed by `render` (re-run 2026-11-21). The `dsh` here is the committed scripted fixture, so the full run → record → render loop is real without a network install or a DSH host; a real target uses the same command with `--dsh /path/to/dsh`.*
 

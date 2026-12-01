@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-test-kit-hero-zh-light.webp" width="100%" alt="dsh-test-kit 配图：一次 npm:dsh-example@1.0.0 测试记录 —— install、config（patchEffective 为 true）、smoke、uninstall、cleanup 全部通过；右侧是冻结 schema 的 dsh-test-drive/v1 记录与 pass 判定">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-zh-light.webp" width="100%" alt="dsh-test-kit 配图：一次 npm:dsh-example@1.0.0 测试记录 —— install、config（patchEffective 为 true）、smoke、uninstall、cleanup 全部通过；右侧是冻结 schema 的 dsh-test-drive/v1 记录与 pass 判定">
 </picture>
 
 # dsh-test-kit
@@ -32,8 +32,8 @@
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="dsh-test-kit 结构图：插件目标装进一次性 DSH_HOME，核对 dump-config 里的补丁层，用无凭据的 headless 冒烟真启动一次，然后卸载包并把自有的临时根目录隔离删除；冻结 schema 的 dsh-test-drive/v1 记录驱动 Markdown / JUnit 报告，并给出 pass/fail/partial/unknown 判定">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="dsh-test-kit 结构图：插件目标装进一次性 DSH_HOME，核对 dump-config 里的补丁层，用无凭据的 headless 冒烟真启动一次，然后卸载包并把自有的临时根目录隔离删除；冻结 schema 的 dsh-test-drive/v1 记录驱动 Markdown / JUnit 报告，并给出 pass/fail/partial/unknown 判定">
 </picture>
 
 *结构：安装 → 证明 → 记录；`verdict` 与退出码都由 `stages[]` 推导，`render` 会重新折叠判定而不是相信记录自己的声明；图内只有真实的阶段名、参数名与文件名，五语共用同一张结构图。*
@@ -238,7 +238,7 @@ tests/                     CLI + subprocess specs and the scripted fake dsh
 
 ## 开发
 
-![dsh-test-kit 动图：对着仓库自带的脚本化 dsh fixture 跑的一次真实测试 —— install、config、smoke、uninstall、cleanup 全部通过，冻结记录写出，render 再产出 Markdown + JUnit 报告](docs/assets/dsh-test-kit-demo.gif)
+![dsh-test-kit 动图：对着仓库自带的脚本化 dsh fixture 跑的一次真实测试 —— install、config、smoke、uninstall、cleanup 全部通过，冻结记录写出，render 再产出 Markdown + JUnit 报告](https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-demo.gif)
 
 *动图是 CLI 的真实输出：先 `node lib/cli.js run npm:dsh-example@1.0.0 --dsh tests/fixtures/fake-dsh.mjs`，再 `render`（2026-11-21 复跑）。这里的 `dsh` 是仓库自带的脚本化 fixture，所以完整的 run → 记录 → 报告闭环、不联网、不需要 DSH 宿主都是真的；换真实目标只需把 `--dsh` 指向本机 dsh。*
 

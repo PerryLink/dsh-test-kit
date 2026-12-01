@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-test-kit-hero-en-light.webp" width="100%" alt="dsh-test-kit: um test drive registrado de npm:dsh-example@1.0.0 — install, config com patchEffective true, smoke, uninstall e cleanup passam; o registro congelado dsh-test-drive/v1 e o veredicto pass ficam à direita">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-en-light.webp" width="100%" alt="dsh-test-kit: um test drive registrado de npm:dsh-example@1.0.0 — install, config com patchEffective true, smoke, uninstall e cleanup passam; o registro congelado dsh-test-drive/v1 e o veredicto pass ficam à direita">
 </picture>
 
 # dsh-test-kit
@@ -45,8 +45,8 @@ a instalação do perfil descartável.
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="estrutura do dsh-test-kit: um alvo de plugin é instalado num DSH_HOME descartável, a camada de patch do dump-config é verificada, um smoke headless sem credenciais o inicia, o pacote é removido e a raiz temporária própria é colocada em quarentena; o registro congelado dsh-test-drive/v1 alimenta os relatórios Markdown/JUnit e o veredicto pass/fail/partial/unknown">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="estrutura do dsh-test-kit: um alvo de plugin é instalado num DSH_HOME descartável, a camada de patch do dump-config é verificada, um smoke headless sem credenciais o inicia, o pacote é removido e a raiz temporária própria é colocada em quarentena; o registro congelado dsh-test-drive/v1 alimenta os relatórios Markdown/JUnit e o veredicto pass/fail/partial/unknown">
 </picture>
 
 *Estrutura: instalar → provar → registrar; `verdict` e o código de saída derivam de `stages[]`, o `render` refaz o veredicto em vez de confiar na declaração do próprio registro, e os rótulos dentro do diagrama são os nomes reais de fases, flags e arquivos, então a mesma imagem serve aos cinco idiomas.*
@@ -289,7 +289,7 @@ inicia processos. É isso que torna o `dsh-test-kit run` iniciável com Node pur
 
 ## Desenvolvimento
 
-![dsh-test-kit: uma execução real de test drive contra o fixture dsh roteirizado que vem no repositório — install, config, smoke, uninstall e cleanup passam, o registro congelado é gravado e o render emite o par Markdown + JUnit](docs/assets/dsh-test-kit-demo.gif)
+![dsh-test-kit: uma execução real de test drive contra o fixture dsh roteirizado que vem no repositório — install, config, smoke, uninstall e cleanup passam, o registro congelado é gravado e o render emite o par Markdown + JUnit](https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-demo.gif)
 
 *Animado: a saída real do CLI para `node lib/cli.js run npm:dsh-example@1.0.0 --dsh tests/fixtures/fake-dsh.mjs` seguida de `render` (re-executado em 2026-11-21). O `dsh` aqui é o fixture roteirizado que vem no repositório, então o ciclo completo run → registro → relatórios é real sem instalação de rede ou host do DSH; um alvo real usa o mesmo comando com `--dsh /caminho/para/dsh`.*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-hero-en-dark.webp">
-  <img src="docs/assets/dsh-test-kit-hero-en-light.webp" width="100%" alt="dsh-test-kit: una prueba registrada de npm:dsh-example@1.0.0 — install, config con patchEffective true, smoke, uninstall y cleanup pasan; el registro congelado dsh-test-drive/v1 y el veredicto pass están a la derecha">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-hero-en-light.webp" width="100%" alt="dsh-test-kit: una prueba registrada de npm:dsh-example@1.0.0 — install, config con patchEffective true, smoke, uninstall y cleanup pasan; el registro congelado dsh-test-drive/v1 y el veredicto pass están a la derecha">
 </picture>
 
 # dsh-test-kit
@@ -45,8 +45,8 @@ acceso de red para la instalación del perfil desechable.
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-test-kit-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="estructura de dsh-test-kit: un objetivo de plugin se instala en un DSH_HOME desechable, se comprueba la capa de parche de dump-config, un smoke headless sin credenciales lo arranca, luego se elimina el paquete y se pone en cuarentena la raíz temporal propia; el registro congelado dsh-test-drive/v1 alimenta los informes Markdown/JUnit y el veredicto pass/fail/partial/unknown">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-flow-v5-light.svg" width="100%" alt="estructura de dsh-test-kit: un objetivo de plugin se instala en un DSH_HOME desechable, se comprueba la capa de parche de dump-config, un smoke headless sin credenciales lo arranca, luego se elimina el paquete y se pone en cuarentena la raíz temporal propia; el registro congelado dsh-test-drive/v1 alimenta los informes Markdown/JUnit y el veredicto pass/fail/partial/unknown">
 </picture>
 
 *Estructura: instalar → probar → registrar; `verdict` y el código de salida se derivan de `stages[]`, `render` vuelve a plegar el veredicto en vez de fiarse de la afirmación del propio registro, y las etiquetas dentro del diagrama son los nombres reales de fases, flags y ficheros, así que la misma imagen sirve para los cinco idiomas.*
@@ -292,7 +292,7 @@ arrancar con Node a secas.
 
 ## Desarrollo
 
-![dsh-test-kit: una ejecución real de test drive contra el fixture dsh con guion incluido en el repo — install, config, smoke, uninstall y cleanup pasan, se escribe el registro congelado y render emite el par Markdown + JUnit](docs/assets/dsh-test-kit-demo.gif)
+![dsh-test-kit: una ejecución real de test drive contra el fixture dsh con guion incluido en el repo — install, config, smoke, uninstall y cleanup pasan, se escribe el registro congelado y render emite el par Markdown + JUnit](https://raw.githubusercontent.com/PerryLink/dsh-test-kit/main/docs/assets/dsh-test-kit-demo.gif)
 
 *Animado: la salida real del CLI para `node lib/cli.js run npm:dsh-example@1.0.0 --dsh tests/fixtures/fake-dsh.mjs` seguida de `render` (re-ejecutado el 2026-11-21). El `dsh` aquí es el fixture con guion incluido en el repo, así que el ciclo completo run → registro → informes es real sin instalación de red ni host de DSH; un objetivo real usa el mismo comando con `--dsh /ruta/a/dsh`.*
 
