@@ -48,7 +48,7 @@
     "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
   },
   "scripts": {
-    "check": "pnpm run typecheck && pnpm test && npm run build && node lib/cli.js --version",
+    "check": "npm run typecheck && npm test && npm run build && node lib/cli.js --version",
     "build": "tsdown && node scripts/verify-build.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
