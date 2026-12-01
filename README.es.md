@@ -11,7 +11,7 @@
 
 *Instalar → probar el parche → arrancar sin credenciales → desinstalar → limpiar en un `DSH_HOME` desechable, con el registro congelado `dsh-test-drive/v1` y los informes Markdown/JUnit como única salida que cuenta.*
 
-[English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
+[English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![ci](https://github.com/PerryLink/dsh-test-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PerryLink/dsh-test-kit/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
