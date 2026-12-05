@@ -11,6 +11,8 @@
 
 *一次性 `DSH_HOME` 里走完：安装 → 补丁生效证明 → 无凭据真启动 → 卸载 → 清理；最终只有冻结 schema 的 `dsh-test-drive/v1` 记录和 Markdown / JUnit 报告算数。*
 
+最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+
 [English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![ci](https://github.com/PerryLink/dsh-test-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PerryLink/dsh-test-kit/actions/workflows/ci.yml)
@@ -109,7 +111,7 @@ dsh-test-kit render --input out.json --out-dir reports
 ```json
 {
   "schema": "dsh-test-drive/v1",
-  "run": { "runId": "tdr_…", "harnessVersion": "0.2.2-rc.3", "pluginVersion": "0.1.0", "…": "…" },
+  "run": { "runId": "tdr_…", "harnessVersion": "0.2.2-rc.3", "pluginVersion": "0.1.1", "…": "…" },
   "target": { "kind": "npm", "spec": "dsh-score@0.2.28", "resolved": { "packageName": "dsh-score", "packageVersion": "0.2.28", "hasBundleManifest": true } },
   "stages": {
     "install":   { "status": "pass", "…": "…" },

@@ -35,10 +35,10 @@ function parseTarget(target) {
   const raw = target.replace(/^npm:/u, '')
   if (raw.startsWith('@')) {
     const at = raw.indexOf('@', 1)
-    return at > 0 ? { name: raw.slice(0, at), version: raw.slice(at + 1) } : { name: raw, version: '0.1.0' }
+    return at > 0 ? { name: raw.slice(0, at), version: raw.slice(at + 1) } : { name: raw, version: '0.1.1' }
   }
   const at = raw.indexOf('@')
-  return at > 0 ? { name: raw.slice(0, at), version: raw.slice(at + 1) } : { name: raw, version: '0.1.0' }
+  return at > 0 ? { name: raw.slice(0, at), version: raw.slice(at + 1) } : { name: raw, version: '0.1.1' }
 }
 
 if (args[0] === 'plugin' && args[1] === '--profile') {

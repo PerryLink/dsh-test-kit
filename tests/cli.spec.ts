@@ -46,7 +46,7 @@ function sampleResult(overrides: { install?: 'pass' | 'fail' | 'skipped'; patch?
       finishedAt: '2026-11-14T00:00:01.000Z',
       durationMs: 1_000,
       harnessVersion: '0.2.2-rc.3',
-      pluginVersion: '0.1.0',
+      pluginVersion: '0.1.1',
       platform: 'linux',
       node: 'v24.22.1',
     },
@@ -176,7 +176,7 @@ describe('run through the local adapter', () => {
     expect(result.stages.smoke.status).toBe('pass')
     expect(result.stages.uninstall.status).toBe('pass')
     expect(result.stages.cleanup).toMatchObject({ status: 'pass', quarantined: true, removed: true })
-    expect(result.run.pluginVersion).toBe('0.1.0')
+    expect(result.run.pluginVersion).toBe('0.1.1')
     expect(result.isolation.hostHomeTouched).toBe(false)
   })
 
