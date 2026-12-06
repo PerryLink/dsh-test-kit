@@ -69,5 +69,11 @@
   },
   "dependencies": {
     "zod": "4.6.6"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "listedByDefault": false
+    }
   }
 }
