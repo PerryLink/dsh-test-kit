@@ -11,7 +11,7 @@
 
 *एक थ्रोअवे `DSH_HOME` में इंस्टॉल → पैच का प्रमाण → बिना क्रेडेंशियल बूट → अनइंस्टॉल → क्लीनअप, और अंत में केवल फ़्रोज़न `dsh-test-drive/v1` रिकॉर्ड तथा Markdown/JUnit रिपोर्ट ही मायने रखती हैं।*
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -132,7 +132,7 @@ dsh-test-kit render --input out.json --out-dir reports
 ```json
 {
   "schema": "dsh-test-drive/v1",
-  "run": { "runId": "tdr_…", "harnessVersion": "0.2.2-rc.3", "pluginVersion": "0.1.2", "…": "…" },
+  "run": { "runId": "tdr_…", "harnessVersion": "0.2.2-rc.3", "pluginVersion": "0.1.3", "…": "…" },
   "target": { "kind": "npm", "spec": "dsh-score@0.2.28", "resolved": { "packageName": "dsh-score", "packageVersion": "0.2.28", "hasBundleManifest": true } },
   "stages": {
     "install":   { "status": "pass", "…": "…" },
