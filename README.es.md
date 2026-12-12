@@ -11,7 +11,7 @@
 
 *Instalar → probar el parche → arrancar sin credenciales → desinstalar → limpiar en un `DSH_HOME` desechable, con el registro congelado `dsh-test-drive/v1` y los informes Markdown/JUnit como única salida que cuenta.*
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -133,7 +133,7 @@ línea JSON con las rutas absolutas y el veredicto.
 ```json
 {
   "schema": "dsh-test-drive/v1",
-  "run": { "runId": "tdr_…", "harnessVersion": "0.2.2-rc.3", "pluginVersion": "0.1.1", "…": "…" },
+  "run": { "runId": "tdr_…", "harnessVersion": "0.2.2-rc.3", "pluginVersion": "0.1.2", "…": "…" },
   "target": { "kind": "npm", "spec": "dsh-score@0.2.28", "resolved": { "packageName": "dsh-score", "packageVersion": "0.2.28", "hasBundleManifest": true } },
   "stages": {
     "install":   { "status": "pass", "…": "…" },

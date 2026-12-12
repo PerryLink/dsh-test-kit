@@ -13,7 +13,7 @@
 
 *Install → patch proof → keyless boot → uninstall → cleanup in a throwaway `DSH_HOME`, with the frozen `dsh-test-drive/v1` record and the Markdown/JUnit reports as the only output that counts.*
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -134,7 +134,7 @@ the absolute paths and the verdict.
 ```json
 {
   "schema": "dsh-test-drive/v1",
-  "run": { "runId": "tdr_…", "harnessVersion": "0.2.2-rc.3", "pluginVersion": "0.1.1", "…": "…" },
+  "run": { "runId": "tdr_…", "harnessVersion": "0.2.2-rc.3", "pluginVersion": "0.1.2", "…": "…" },
   "target": { "kind": "npm", "spec": "dsh-score@0.2.28", "resolved": { "packageName": "dsh-score", "packageVersion": "0.2.28", "hasBundleManifest": true } },
   "stages": {
     "install":   { "status": "pass", "…": "…" },
